@@ -1,0 +1,4 @@
+Get-MSStoreDownloadLink is adapted from 1NobleCyber/Get-MSStoreDownloadLinks.
+https://github.com/1NobleCyber/Get-MSStoreDownloadLinks
+The upstream license is included in Upstream-LICENSE.txt.
+The original script credits https://github.com/MattiasC85/Scripts/tree/master/OSD.
